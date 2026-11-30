@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prescripción dietoterapéutica · Manual y test</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/quiz.css?v=1">
+</head>
+<body class="m1">
+<nav class="topnav" aria-label="Secciones"><div class="wrap">
+<a class="brand" href="index.html" aria-current="page">Prescripción dietoterapéutica</a>
+<a href="guia.html">Manual de estudio</a>
+<a href="test.html">Test · 20 preguntas</a>
+<a href="pauta.html">Pauta</a>
+</div></nav>
+<header class="hero"><div class="wrap">
+<div class="kicker">Dietoterapia Infantojuvenil II (NUT 421) · Nutrición y Dietética UCM · 4.º año</div>
+<h1>De los requerimientos a la prescripción</h1>
+<p>Un manual para aprender a prescribir paso a paso (vía, fórmula, método, requerimientos, dilución, volúmenes, velocidad, adecuación y módulos) y un test de 20 preguntas para entrenar hasta resolver casos completos sin ayuda.</p>
+<div class="chips"><span>Basado en tu PPT y el Consolidado</span><span>Cálculos paso a paso</span><span>4 casos clínicos</span></div>
+</div></header>
+<div class="wrap">
+<section class="cards" aria-label="Recursos">
+<a class="card" href="guia.html" style="--c:#0f7a63">
+<span class="mk">Parte 1 · Manual</span>
+<h2>Guía paso a paso</h2>
+<p>Evaluación inicial, árbol de decisión de la vía, fórmulas, métodos de administración, requerimientos, dilución, fichas técnicas, adecuación, módulos y modelos de prescripción.</p>
+<ul><li>15 ejemplos resueltos con todas las operaciones</li><li>Checklist final y pauta de evaluación 1,0–7,0</li></ul>
+<span class="go">Abrir el manual →</span>
+</a>
+<a class="card" href="test.html" style="--c:#1f5fa8">
+<span class="mk">Parte 2 · Test · 20 preguntas</span>
+<h2>Test progresivo</h2>
+<p>Conceptos (pareados, ordenar, V/F, completar), 11 ejercicios de cálculo y 4 casos clínicos integrados con prescripción completa. Solo 3 preguntas de alternativas.</p>
+<ul><li>Retroalimentación con el desarrollo de cada cálculo</li><li>Nota con exigencia 60 % y contenidos a reforzar</li></ul>
+<span class="prog" data-k="t1" data-n="46"></span>
+<span class="go">Abrir el test →</span>
+</a>
+</section>
+<section class="howto">
+<h2>Cómo usarlo</h2>
+<ol>
+<li>Lee el manual en orden. Cada contenido indica si viene de <b>tus apuntes</b>, si es un <b>complemento general</b> o si usa un <b>dato hipotético</b> (tus documentos no traen fichas técnicas).</li>
+<li>En el test, responde cada pregunta y presiona <b>«Comprobar respuesta»</b>. Verás si acertaste, el desarrollo paso a paso y la fuente. Con «Reintentar» vuelves a responder.</li>
+<li>Los casos 17 a 20 tienen un <b>espacio de desarrollo</b> para tus cálculos. Arriba del test hay una <b>tabla de referencia</b> (Schofield, FA, FP, crecimiento, NSI, agua).</li>
+<li><b>Nivel 5:</b> cuando quieras una corrección tipo prueba, envía tu prescripción completa por escrito en el chat. La corrijo con la pauta del manual y te pongo nota de 1,0 a 7,0.</li>
+</ol>
+</section>
+<section class="warnbox">
+<h2>Notas sobre el material</h2>
+<ul>
+<li><b>Factor patológico de la desnutrición:</b> el Consolidado usa 1,1–1,2 / 1,3–1,4 / &gt;1,4 (energía) y 1,3 / 1,4–1,6 / &gt;1,7 (proteínas); el PPT muestra 2,0 para «desnutrido» y 1,5–1,7 para «riesgo de desnutrir». Cada caso del test indica qué factor usar.</li>
+<li><b>Fichas técnicas:</b> tus documentos solo traen la dilución y los 67 kcal/100 mL de la fórmula de inicio. Las fichas de la fórmula polimérica, la RTH y los módulos son hipotéticas.</li>
+<li><b>No están en tus apuntes:</b> la clasificación polimérica / oligomérica / elemental / específica, las indicaciones de cada vía, la administración intermitente, la cantidad de agua para reconstituir y los rangos de adecuación (90–110 %). El manual los incluye marcados como complemento.</li>
+</ul>
+</section>
+<footer>Elaborado a partir del PPT «Requerimientos nutricionales y alimentación en el paciente pediátrico hospitalizado» (Nta. Carolina Torres, NUT 421, UCM 2026) y del Consolidado Pediatría 2025 (Área Clínica Pediátrica UCM).</footer>
+</div>
+<script>
+document.querySelectorAll(".prog").forEach(function (s) {
+  var k = s.getAttribute("data-k"), tot = Number(s.getAttribute("data-n")), n = 0;
+  try { var st = JSON.parse(localStorage.getItem("pd-dieto-v1-" + k) || "{}"); n = Object.keys(st.chk || {}).length; } catch (e) {}
+  s.textContent = n >= tot ? "Test completo: revisa tu hoja de respuestas" : n ? "En curso: " + n + " de " + tot + " ítems comprobados" : "Sin iniciar";
+});
+</script>
+</body>
+</html>

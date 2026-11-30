@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manual · Prescripción dietoterapéutica y adecuación de fórmulas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/quiz.css?v=1">
+<link rel="stylesheet" href="assets/guia.css?v=1">
+</head>
+<body class="m1">
+<nav class="topnav" aria-label="Secciones"><div class="wrap">
+<a class="brand" href="index.html">Prescripción dietoterapéutica</a>
+<a href="guia.html" aria-current="page">Manual de estudio</a>
+<a href="test.html">Test · 20 preguntas</a>
+<a href="pauta.html">Pauta</a>
+</div></nav>
+<header class="hero"><div class="wrap">
+<div class="kicker">Dietoterapia Infantojuvenil II (NUT 421) · Nutrición y Dietética UCM</div>
+<h1>Manual: de los requerimientos a la prescripción</h1>
+<p>Cómo pasar de los antecedentes de un paciente a una indicación escrita: vía, fórmula, método de administración, requerimientos, dilución, gramaje, volúmenes, velocidad, módulos y adecuación. Cada cálculo va paso a paso, con unidades.</p>
+<div class="chips"><span>Fuente principal: tus apuntes</span><span>Cálculos paso a paso</span><span>Modelos de prescripción</span><span>Checklist final</span></div>
+</div></header>
+
+<div class="wrap guide">
+
+<section class="warnbox" aria-labelledby="leer">
+<h2 id="leer">Antes de empezar: cómo leer este manual</h2>
+<p style="margin:0 0 8px">Usé dos documentos: el <b>PPT «Requerimientos nutricionales y alimentación en el paciente pediátrico hospitalizado»</b> (Nta. Carolina Torres, NUT 421, 2026) y el <b>«Consolidado Pediatría 2025»</b> (Área Clínica Pediátrica UCM). Cada contenido lleva una etiqueta:</p>
+<ul>
+<li><span class="src doc">Apuntes</span> está en tus documentos. Es lo que debes usar en la prueba.</li>
+<li><span class="src gen">Complemento general</span> <b>no</b> está en tus documentos. Lo agrego porque lo pediste (vías, tipos de fórmulas, métodos), sin dosis ni velocidades inventadas. Confírmalo con tu docente antes de usarlo en una evaluación.</li>
+<li><span class="src hyp">Dato hipotético</span> tus documentos <b>no traen fichas técnicas</b> (ni la composición de NAN, Pediasure, Ensure, fórmulas RTH ni módulos). Para enseñarte el procedimiento uso fichas inventadas y marcadas como tales. En la prueba usa siempre la ficha que te entreguen.</li>
+</ul>
+<p style="margin:8px 0 0"><b>Diferencias dentro de tus propios apuntes</b> (no las mezcles): el factor patológico de la desnutrición aparece como <b>1,1–1,2 / 1,3–1,4 / &gt;1,4</b> (riesgo, moderada, grave) en el Consolidado, como <b>2,0</b> («desnutrido») y <b>1,5–1,7</b> («riesgo de desnutrir») en la tabla del PPT, y una lámina del PPT pone bajo «Desnutrido» los valores <b>1,1–1,3 / 1,4–1,6 / &gt;1,7</b>, que en el Consolidado son el <b>factor de desnutrición para proteínas</b>. Usa el valor que te indique el enunciado o tu docente, y escribe cuál usaste.</p>
+</section>
+
+<nav class="toc" aria-label="Contenido"><h2>Contenido</h2><ol>
+<li><a href="#s1">Evaluación inicial del paciente</a></li>
+<li><a href="#s2">Elección de la vía de alimentación</a></li>
+<li><a href="#s3">Selección de la fórmula</a></li>
+<li><a href="#s4">Método de administración</a></li>
+<li><a href="#s5">Cálculo de requerimientos</a></li>
+<li><a href="#s6">Del requerimiento al volumen: mL/día, mL/vez, mL/h</a></li>
+<li><a href="#s7">Porcentaje de dilución y gramaje</a></li>
+<li><a href="#s8">Fórmulas comerciales y fichas técnicas</a></li>
+<li><a href="#s9">Adecuación nutricional</a></li>
+<li><a href="#s10">Módulos nutricionales</a></li>
+<li><a href="#s11">Modificar y enriquecer una fórmula</a></li>
+<li><a href="#s12">Redacción de la prescripción</a></li>
+<li><a href="#s13">Checklist final</a></li>
+<li><a href="#s14">Pauta de evaluación (nota 1,0 a 7,0)</a></li>
+</ol></nav>
+
+<!-- ============ 1 ============ -->
+<section class="gsec" id="s1">
+<h2><span class="nn">1</span>Evaluación inicial del paciente</h2>
+<p class="lead">Antes de calcular nada, ordena los antecedentes. Cada dato que reúnas aquí se usa después en una decisión concreta.</p>
+<div class="tbl"><table>
+<thead><tr><th>Qué revisar</th><th>Para qué decisión lo necesito</th><th>Fuente</th></tr></thead>
+<tbody>
+<tr><td><b>Edad y categoría</b>: RN (0–27 días), lactante menor (28 días–11 m 29 d), lactante mayor (12 m–1 a 11 m 29 d), preescolar (2–4 a 11 m 29 d), escolar (5–10 a 11 m 29 d), adolescente (desde 11 a)</td><td>Nombre del régimen («Régimen lactante menor…»), ecuación de Schofield/OMS, si se suma crecimiento, tipo de leche, NSI, fraccionamiento</td><td><span class="src doc">Apuntes</span></td></tr>
+<tr><td><b>Edad cronológica</b> (y biológica en adolescentes)</td><td>Los requerimientos se calculan <b>siempre con la edad cronológica</b>. La biológica solo sirve para evaluar el estado nutricional si difiere en más de 1 año</td><td><span class="src doc">Apuntes</span></td></tr>
+<tr><td><b>Sexo, peso, talla</b></td><td>Ecuación de TMB, crecimiento, peso a utilizar</td><td><span class="src doc">Apuntes</span></td></tr>
+<tr><td><b>Diagnóstico nutricional integrado</b> (P/E, P/T, IMC/E, T/E, PCe/E; en DNT: tipo, etiología, duración, severidad)</td><td>Qué peso usar (real, ideal, DE anterior, ajustado), factor patológico, calorías de inicio</td><td><span class="src doc">Apuntes</span></td></tr>
+<tr><td><b>Contexto</b>: hospitalizado o ambulatorio</td><td>Hospitalizado: Schofield/OMS × FA × FP + crecimiento. Ambulatorio: método factorial FAO/OMS. El riesgo nutricional solo se plantea en contexto hospitalario</td><td><span class="src doc">Apuntes</span></td></tr>
+<tr><td><b>Diagnóstico médico</b></td><td>Factor patológico (cáncer, sepsis, quemado, fractura, infección, peritonitis, DNT)</td><td><span class="src doc">Apuntes</span></td></tr>
+<tr><td><b>Nivel de postración</b>: coma, reposo relativo, deambula</td><td>Factor de actividad: 1,0 · 1,2 · 1,25</td><td><span class="src doc">Apuntes</span></td></tr>
+<tr><td><b>Alimentación actual</b>: LM, fórmula, papillas, cuánto come</td><td>Si la vía oral basta o hay que complementar; nutrición mixta</td><td><span class="src doc">Apuntes</span></td></tr>
+<tr><td><b>Desarrollo neuromuscular</b> (reflejo de extrusión, succión, cuchara, masticación)</td><td>Consistencia: solo líquidos, papilla, picado, menú de la casa</td><td><span class="src doc">Apuntes</span></td></tr>
+<tr><td><b>Deglución y conciencia</b></td><td>Si puede comer por boca con seguridad o necesita sonda</td><td><span class="src gen">Complemento</span></td></tr>
+<tr><td><b>Capacidad digestiva y absortiva</b> (tracto funcionante, diarrea, resecciones, íleo)</td><td>Si usar el intestino (oral/enteral) o no (parenteral); tipo de fórmula</td><td><span class="src gen">Complemento</span></td></tr>
+</tbody></table></div>
+<h3>Preguntas que debes hacerte</h3>
+<ol>
+<li>¿Qué categoría de edad tiene? → define el nombre del régimen y las tablas.</li>
+<li>¿Está hospitalizado? → define la ecuación.</li>
+<li>¿Cuál es su diagnóstico nutricional? → define el peso a utilizar.</li>
+<li>¿Qué enfermedad tiene y cuánto se mueve? → FP y FA.</li>
+<li>¿Puede tragar de forma segura y está consciente? ¿Su intestino funciona? → vía.</li>
+<li>¿Cuánto logra comer por boca? → oral exclusiva, mixta o enteral exclusiva.</li>
+</ol>
+<div class="box gen"><span class="bt">Complemento general: ¿puede alimentarse por vía oral?</span>
+<p>Sí, si está consciente y alerta, tiene una deglución segura (sin tos, atoro ni aspiración con los alimentos), su intestino funciona y logra comer una parte suficiente de lo que necesita. Si cumple todo pero no alcanza a cubrir sus requerimientos, primero se enriquece o modula la vía oral; si aun así no alcanza, se complementa con otra vía (mixta).</p></div>
+</section>
+
+<!-- ============ 2 ============ -->
+<section class="gsec" id="s2">
+<h2><span class="nn">2</span>Elección de la vía de alimentación</h2>
+<div class="box doc"><span class="bt">Lo que dicen tus apuntes</span>
+<ul>
+<li>Tipo de nutrición: <b>oral, enteral, parenteral o mixta</b>.</li>
+<li><b>Enteral</b> → vía <b>SNG / SNY / GTT / YTT</b> (sonda nasogástrica, sonda nasoyeyunal, gastrostomía, yeyunostomía), y se administra <b>por BIC o por BOLO</b>.</li>
+<li><b>Parenteral</b> → <b>vía central o vía periférica</b>; <b>continua o cíclica</b>.</li>
+<li>En lactantes, la vía oral se indica <b>«por chupete»</b>; si recibe LM por pecho se escribe «LM a libre demanda». Si la LM no se da por pecho: vía oral, por chupete, en bolos, con horarios.</li>
+<li>Desnutrición moderada–severa hospitalizada: calorías de inicio <b>1/3 del GET</b> por vía oral y enteral, y <b>40 % del GET</b> por vía parenteral.</li>
+</ul></div>
+<p>Tus apuntes no detallan <b>cuándo</b> se elige cada vía. Lo siguiente es el razonamiento clínico general:</p>
+<div class="tbl"><table>
+<thead><tr><th>Vía</th><th>Se indica cuando…</th><th>No se recomienda cuando…</th><th>Ejemplos</th></tr></thead>
+<tbody>
+<tr><td><b>Oral</b></td><td>Consciente, deglución segura, intestino funcionante y logra comer lo suficiente (aunque sea con modificaciones de consistencia, digestibilidad o módulos)</td><td>Compromiso de conciencia, trastorno de deglución con riesgo de aspiración, ingesta muy insuficiente</td><td>Lactante con LM o fórmula; preescolar con régimen blando liviano; gestante</td></tr>
+<tr><td><b>Enteral</b></td><td>Intestino funcionante, pero no puede o no logra comer por boca (no traga, está intubado, ingesta insuficiente)</td><td>Intestino no funcionante: obstrucción, íleo, vómitos incoercibles, diarrea grave</td><td>Daño neurológico con disfagia (GTT), paciente en coma (SNG), prematuro sin succión</td></tr>
+<tr><td><b>Parenteral</b></td><td>El intestino no puede usarse o no alcanza a absorber lo necesario</td><td>Cuando el intestino funciona: siempre se prefiere usarlo</td><td>Íleo, obstrucción intestinal, intestino corto grave, postoperatorio abdominal prolongado</td></tr>
+<tr><td><b>Mixta</b></td><td>Una sola vía no cubre los requerimientos: oral + enteral, oral + parenteral o enteral + parenteral</td><td>Cuando una vía sola alcanza</td><td>Escolar oncológico que come el 60 % y completa con enteral nocturna; transición de parenteral a enteral</td></tr>
+</tbody></table></div>
+<p class="muted" style="font-size:14px">Fuente de la tabla: <span class="src gen">Complemento general</span>. La regla de fondo es «si el intestino funciona, úsalo».</p>
+<h3>Árbol de decisión</h3>
+<div class="tree" role="group" aria-label="Árbol de decisión de la vía">
+<div class="node q1"><b>1. ¿El tracto digestivo funciona y puede usarse?</b></div>
+<div class="branch">
+<div><span class="ans">No</span><div class="node endw"><b>Parenteral</b> (central o periférica; continua o cíclica). Si el intestino recupera función, transitar a mixta y luego a enteral u oral.</div></div>
+<div><span class="ans">Sí</span><div class="node q1"><b>2. ¿Está consciente y traga de forma segura?</b></div>
+<div class="branch">
+<div><span class="ans">No</span><div class="node end"><b>Enteral exclusiva</b> por SNG/GTT (o SNY/YTT si el estómago no tolera). BIC o bolo.</div></div>
+<div><span class="ans">Sí</span><div class="node q1"><b>3. ¿Cubre sus requerimientos comiendo?</b></div>
+<div class="branch">
+<div><span class="ans">Sí</span><div class="node end"><b>Oral</b> (ajustar consistencia, digestibilidad, volúmenes; modular si hace falta).</div></div>
+<div><span class="ans">No</span><div class="node end"><b>Mixta</b>: oral + enteral (o + parenteral) para completar lo que falta.</div></div>
+</div></div>
+</div></div>
+</div>
+</div>
+<p class="muted" style="font-size:14px">Árbol: <span class="src gen">Complemento general</span>, construido con las vías y modalidades que nombran tus apuntes.</p>
+</section>
+
+<!-- ============ 3 ============ -->
+<section class="gsec" id="s3">
+<h2><span class="nn">3</span>Selección de la fórmula nutricional</h2>
+<h3>3.1 Lo que está en tus apuntes: la fórmula según la edad <span class="src doc">Apuntes</span></h3>
+<div class="tbl"><table>
+<thead><tr><th>Tipo</th><th>Edad</th><th>Qué la caracteriza</th><th>Ejemplos</th></tr></thead>
+<tbody>
+<tr><td><b>Lactancia materna</b></td><td>Exclusiva hasta los 6 m; desde los 6 m hasta los 24 m, LM + alimentos sólidos</td><td>Primera opción. En condiciones específicas se reemplaza con fórmula láctea adecuada para la edad</td><td>«LM a libre demanda»</td></tr>
+<tr><td><b>Fórmula de inicio (FI)</b></td><td>0–6 meses (incluye prematuros)</td><td>Dilución <b>13 %</b> según RSA (13,4–14 % según laboratorio); densidad calórica promedio <b>67 kcal/100 mL</b>; su uso se ciñe al protocolo PNAC</td><td>S-26 Gold (13,8 %), NAN Optipro 1, NAN 1, Enfamil con hierro, Similac con hierro, Similac Advance, Nutrilón Premium 1</td></tr>
+<tr><td><b>Fórmula de continuación</b></td><td>Desde los 6 m (6–11 m)</td><td>Dilución estándar <b>13 % y 15 %</b> según RSA; mayor densidad calórica y proteica que la FI</td><td>NAN 2, NAN Soya, NAN sin lactosa, Nidal, Isomil, Similac 2, Enfamil Premium 2</td></tr>
+<tr><td><b>Leche de vaca entera 26 %</b></td><td>Desde los 12 m</td><td>Leche en polvo 26–18 % MG o fluida 26 % MG</td><td>Nido etapas</td></tr>
+<tr><td><b>Fórmula de crecimiento / junior</b></td><td>Desde los 18 m</td><td>—</td><td>LPC 10 %</td></tr>
+<tr><td><b>Leche semidescremada</b></td><td>Desde los 2 años</td><td>—</td><td>—</td></tr>
+<tr><td><b>Leche descremada</b></td><td>Desde los 5–6 años</td><td>—</td><td>—</td></tr>
+<tr><td><b>Nutrición enteral</b></td><td>Antes del año: fórmula láctea · Desde el 1.<sup>er</sup> año: Pediasure / Fresubin original · Desde los 4 años: Ensure</td><td>En los ejemplos de PD: «Pediasure al 22 %»</td><td>Pediasure, Fresubin original, Ensure</td></tr>
+</tbody></table></div>
+<div class="box doc"><span class="bt">Módulos en tus apuntes</span><p>La prescripción de fórmulas incluye «<b>módulos con dilución</b>» (componente 10) y la de preescolar «<b>suplementado – modulado (%)</b>». Ejemplo textual: «NAN 1 al 13 %, … modulado con FPP al 5 %, hipercalórico, hiperproteico…». Los apuntes no dicen qué contiene ese módulo ni cuánto aporta.</p></div>
+
+<h3>3.2 Clasificación general de fórmulas enterales <span class="src gen">Complemento general</span></h3>
+<p>Tus documentos <b>no</b> desarrollan fórmulas poliméricas, oligoméricas, elementales ni específicas por patología. Esta tabla es un resumen conceptual (sin marcas, dosis ni composiciones):</p>
+<div class="tbl"><table>
+<caption>Tabla comparativa de tipos de fórmulas</caption>
+<thead><tr><th>Tipo</th><th>Qué la caracteriza</th><th>Cuándo se usa</th><th>No es primera elección cuando…</th><th>Antes de elegirla, considera</th></tr></thead>
+<tbody>
+<tr><td><b>Polimérica</b></td><td>Proteína entera, carbohidratos complejos, lípidos de cadena larga. Requiere digestión normal</td><td>La mayoría de los pacientes con intestino funcionante</td><td>Hay mala digestión o mala absorción importante</td><td>Edad (pediátrica o adulto), densidad calórica, volumen tolerado</td></tr>
+<tr><td><b>Oligomérica / semielemental</b></td><td>Proteína hidrolizada (péptidos); parte de los lípidos como TCM</td><td>Capacidad digestiva o absortiva disminuida (p. ej., intestino corto, pancreatitis, intolerancia a polimérica)</td><td>El paciente tolera una polimérica (más barata, menos osmolar)</td><td>Osmolaridad mayor; costo; tolerancia</td></tr>
+<tr><td><b>Elemental</b></td><td>Aminoácidos libres, carbohidratos simples, muy pocos lípidos</td><td>Falla grave de la digestión o alergias graves a proteínas</td><td>Cualquier paciente que tolere péptidos o proteína entera</td><td>Alta osmolaridad, sabor (difícil por vía oral), costo</td></tr>
+<tr><td><b>Específica por patología</b></td><td>Composición modificada para una enfermedad</td><td>Diabetes (CHO modificados), enfermedad renal (restricción de electrolitos y volumen), hepática, entre otras</td><td>No existe la patología o una estándar cubre bien</td><td>Indicación médica y ficha técnica</td></tr>
+<tr><td><b>Normocalórica / hipercalórica</b></td><td>Densidad energética estándar o aumentada por mL</td><td>Hipercalórica: requerimientos altos con restricción de volumen</td><td>No hay restricción de volumen (se puede subir el volumen)</td><td>Tolerancia, osmolaridad, aporte de agua</td></tr>
+<tr><td><b>Normoproteica / hiperproteica</b></td><td>Porcentaje de proteínas estándar o aumentado</td><td>Hiperproteica: catabolismo, desnutrición, heridas, quemados</td><td>Hay restricción proteica</td><td>Que no se superen los máximos (en tus apuntes: no sobrepasar 4 g/kg)</td></tr>
+</tbody></table></div>
+<p class="muted" style="font-size:14px">Los conceptos «hiper/normo/hipo» sí están en tus apuntes, pero como <b>aspectos cuantitativos de la prescripción</b> (hipercalórico, hiperproteico, normoglucídico, normograso), no como tipos de fórmula.</p>
+</section>
+
+<!-- ============ 4 ============ -->
+<section class="gsec" id="s4">
+<h2><span class="nn">4</span>Selección del método de administración</h2>
+<div class="box doc"><span class="bt">Lo que dicen tus apuntes</span>
+<ul>
+<li>Enteral: <b>por BIC</b> (bomba de infusión continua) <b>o por BOLO</b>.</li>
+<li>Por <b>BIC</b> se escribe el <b>volumen día, los mL/hora y las horas de infusión</b>: «1000 ml/día, 50 ml/hora en 20 horas».</li>
+<li>Por <b>BOLO</b> se escribe el <b>volumen por vez, las veces al día y el horario</b>: «60 ml/vez, 8 veces al día (7:00 – 10:00 – … – 04:00)».</li>
+<li>Parenteral: <b>continua o cíclica</b>; se infunde por BIC: «45 ml hora en 22 horas».</li>
+</ul></div>
+<div class="tbl"><table>
+<thead><tr><th>Método</th><th>Cómo es</th><th>Ventajas</th><th>Desventajas</th><th>Situaciones típicas</th></tr></thead>
+<tbody>
+<tr><td><b>Bolo</b> <span class="src doc">Apuntes</span></td><td>Un volumen por vez, varias veces al día (con jeringa o por gravedad), imitando las comidas</td><td>Fisiológico, no requiere bomba, permite movilidad</td><td>Mayor riesgo de distensión, vómito y aspiración si el volumen es grande</td><td>Sonda gástrica (SNG, GTT), paciente estable que tolera volúmenes</td></tr>
+<tr><td><b>Intermitente</b> <span class="src gen">Complemento</span></td><td>Volumen por toma, pero infundido más lento (p. ej., en 30–60 min) por gravedad o bomba</td><td>Mejor tolerancia que el bolo rápido</td><td>Más tiempo de enfermería</td><td>Transición entre continua y bolo</td></tr>
+<tr><td><b>Continua (BIC)</b> <span class="src doc">Apuntes</span></td><td>Goteo constante en mL/h durante muchas horas (p. ej., 20 h)</td><td>Mejor tolerancia, menos residuo gástrico y aspiración</td><td>Requiere bomba, limita la movilidad</td><td>Sonda yeyunal (SNY, YTT: el intestino no tolera bolos), paciente grave o con mala tolerancia</td></tr>
+<tr><td><b>Cíclica</b> <span class="src doc">Apuntes</span> (NP)</td><td>Infusión en menos horas, dejando un período libre</td><td>Libera horas del día, favorece actividad u alimentación oral</td><td>Mayor velocidad en menos horas</td><td>NP domiciliaria; enteral nocturna que complementa la vía oral</td></tr>
+</tbody></table></div>
+<h3>¿Qué características del paciente deciden el método?</h3>
+<ul>
+<li><b>Dónde termina la sonda</b>: en el estómago (SNG, GTT) se puede usar bolo; en el yeyuno (SNY, YTT) se usa infusión continua. <span class="src gen">Complemento</span></li>
+<li><b>Tolerancia</b>: vómitos, distensión o riesgo de aspiración → continua. <span class="src gen">Complemento</span></li>
+<li><b>Gravedad y estabilidad</b>: paciente crítico → continua; estable → bolo. <span class="src gen">Complemento</span></li>
+<li><b>Si come algo por boca</b>: la enteral nocturna (BIC en pocas horas) deja libres las comidas del día. <span class="src gen">Complemento</span></li>
+</ul>
+</section>
+
+<!-- ============ 5 ============ -->
+<section class="gsec" id="s5">
+<h2><span class="nn">5</span>Cálculo de requerimientos</h2>
+<h3>5.1 Energía en el paciente pediátrico hospitalizado <span class="src doc">Apuntes</span></h3>
+<div class="formula">GET = (TMB × FA × FP) + Crecimiento (solo hasta los 12 meses)</div>
+<ul>
+<li><b>TMB</b>: ecuación de <b>Schofield u OMS</b> según edad y sexo (P = peso en kg; T = talla en m).</li>
+<li><b>FA</b> (factor de actividad): coma 1,0 · reposo relativo o movimiento mínimo 1,2 · hospitalizado que deambula 1,25.</li>
+<li><b>FP</b> (factor patológico): cáncer 1,1–1,3 · fractura simple 1–1,3 · infección controlada 1,1–1,2 · sepsis 1,4–1,5 · quemado 1,6–2,0 · desnutrido 2,0 · riesgo de desnutrir 1,5–1,7 · peritonitis 1,2–1,4. «Va a depender del contexto en el que se encuentre el paciente».</li>
+<li><b>Crecimiento</b>: hasta los 12 meses de forma obligatoria. Se multiplica g/día × kcal/g de la tabla. Ejemplo del PPT: niña de 0–3 meses → 31,1 × 6,3 = 195,3 kcal, que se suman al final.</li>
+<li>Ambulatorio: método factorial FAO/OMS (incluye FA moderada; sedentaria −15 %, intensa +15 %).</li>
+</ul>
+<div class="tbl"><table>
+<caption>Schofield y OMS (kcal/día) · P = peso (kg); T = talla (m)</caption>
+<thead><tr><th></th><th>Schofield con peso</th><th>Schofield con peso y talla</th><th>OMS</th></tr></thead>
+<tbody>
+<tr><td>Niños 0–3 a</td><td>59,48 × P − 30,33</td><td>0,167 × P + 1517,4 × T − 617,6</td><td>60,9 × P − 54</td></tr>
+<tr><td>Niños 3–10 a</td><td>22,7 × P + 505</td><td>19,6 × P + 130,3 × T + 414,9</td><td>22,7 × P + 495</td></tr>
+<tr><td>Niños 10–18 a</td><td>13,4 × P + 693</td><td>16,25 × P + 137,2 × T + 515,5</td><td>17,5 × P + 651</td></tr>
+<tr><td>Niñas 0–3 a</td><td>58,29 × P − 31,05</td><td>16,25 × P + 1023,2 × T − 413,5</td><td>61 × P − 51</td></tr>
+<tr><td>Niñas 3–10 a</td><td>20,3 × P + 486</td><td>16,97 × P + 161,8 × T + 371,2</td><td>22,4 × P + 499</td></tr>
+<tr><td>Niñas 10–18 a</td><td>17,7 × P + 659</td><td>8,365 × P + 465 × T + 200</td><td>12,2 × P + 746</td></tr>
+</tbody></table></div>
+<div class="tbl"><table>
+<caption>Crecimiento hasta los 12 meses (g/día × kcal/g)</caption>
+<thead><tr><th>Edad</th><th>Niños g/día</th><th>Niños kcal/g</th><th>Niñas g/día</th><th>Niñas kcal/g</th></tr></thead>
+<tbody><tr><td>0–3 m</td><td>32,7</td><td>6,0</td><td>31,1</td><td>6,3</td></tr><tr><td>3–6 m</td><td>17,7</td><td>2,8</td><td>17,3</td><td>3,7</td></tr><tr><td>6–9 m</td><td>11,8</td><td>1,5</td><td>10,6</td><td>1,8</td></tr><tr><td>9–12 m</td><td>9,1</td><td>2,7</td><td>8,7</td><td>2,3</td></tr></tbody></table></div>
+<h4>Peso a utilizar <span class="src doc">Apuntes</span></h4>
+<ul>
+<li>Riesgo de desnutrir y desnutrición: <b>siempre peso real</b>.</li>
+<li>Recién nacido a preescolar: peso real. Escolar a adolescente: sobrepeso → <b>peso ideal</b> (mediana); obesidad (+2 o +3 DE) → <b>DE anterior</b>; obesidad severa (desde +4 DE) → <b>peso ajustado</b> = (peso real − peso ideal) × 0,25 + peso ideal.</li>
+<li>Peso ideal: &lt; 1 año P/E mediana; &gt; 1 año P/T mediana; &gt; 5 años IMC/E mediana × talla².</li>
+</ul>
+<h4>Desnutrición <span class="src doc">Apuntes (Consolidado)</span></h4>
+<ul>
+<li>Siempre por Schofield, con peso real. FP: riesgo 1,1–1,2; moderada 1,3–1,4; grave &gt;1,4.</li>
+<li><b>Calorías de inicio (moderada–severa)</b>: nutrición oral y enteral = <b>1/3 del GET</b>; nutrición parenteral = <b>40 % del GET</b> (referencia ASPEN, síndrome de realimentación).</li>
+<li>DNT crónica con ingesta: puede entregarse el GET.</li>
+</ul>
+
+<h3>5.2 Proteínas <span class="src doc">Apuntes</span></h3>
+<div class="formula">Proteínas (g/día) = Peso (kg) × NSI (g/kg/día) × FP</div>
+<ul>
+<li>El <b>NSI</b> (nivel seguro de ingesta, columna «safe level») es el <b>mínimo</b> para la edad; según el contexto se aumenta con el FP.</li>
+<li>NSI 0–6 meses: 1 m 1,77 · 2 m 1,50 · 3 m 1,36 · 4 m 1,24 · 6 m 1,14 (5 meses: promediar ≈ 1,2).</li>
+<li>NSI 6 m–10 a: 0,5 a 1,31 · 1 a 1,14 · 1,5 a 1,03 · 2 a 0,97 · 3 a 0,90 · 4 a 0,86 · 5 a 0,85 · 6 a 0,89 · 7 a 0,91 · 8 a 0,92 · 9 a 0,92 · 10 a 0,91. «Se puede aproximar si tiene edad más cercana al próximo nivel».</li>
+<li>Desnutrición: Prot = NSI × peso × F.DNT (leve 1,3; moderada 1,4–1,6; severa &gt;1,7). <b>No sobrepasar 4 g/kg</b>. % VCT: 0–12 m 7–10 %; 12–23 m 10–15 %; &gt;24 m 15–25 %.</li>
+</ul>
+<h3>5.3 Lípidos, carbohidratos, fibra y agua <span class="src doc">Apuntes</span></h3>
+<div class="tbl"><table><thead><tr><th>Nutriente</th><th>Recomendación</th></tr></thead><tbody>
+<tr><td>Lípidos</td><td>0–5/6 m: con LM 55 % VCT; con fórmula o mixta 45 % · 7–12 m 40 % · 1–3 a 30–35 % · &gt;3 a 30 %</td></tr>
+<tr><td>Carbohidratos</td><td>0–6 m 40–45 % VCT · desde los 6 m 50–60 %</td></tr>
+<tr><td>Fibra</td><td>1–3 a 19 g · 4–8 a 25 g · niñas desde 9 a 31 g · niños desde 9 a 26 g</td></tr>
+<tr><td>Agua (mL/kg/día)</td><td>10 días 125–150 · 3 m 140–160 · 6 m 130–155 · 1 a 120–135 · 2 a 115–125 · 6 a 90–100 · 10 a 70–85 · 14 a 50–60</td></tr>
+</tbody></table></div>
+<h3>5.4 Gestante <span class="src doc">Apuntes (Consolidado)</span></h3>
+<p>Energía = peso × 25–30 kcal/kg (forma acordada en el taller, ajustando las kcal/kg según el estado nutricional) + <b>2.º trimestre 300–350 kcal y 8 g de proteínas</b>; <b>3.<sup>er</sup> trimestre 350–450 kcal y 26 g</b>. Proteínas 0,8–1 g/kg (sin diabetes gestacional) o 1,1–1,5 g/kg (con DG). Los extras se suman después de distribuir la molécula calórica, sin redistribuirla.</p>
+
+<details class="ex" open><summary>Ejemplo resuelto 1 · Lactante hospitalizado</summary>
+<p><b>Datos:</b> niño de 8 meses, 7,5 kg, eutrófico, hospitalizado por una infección controlada, en reposo relativo. Usaremos FP 1,1.</p>
+<div class="calc">
+<div><b>Paso 1 · TMB (Schofield con peso, niños 0–3 a)</b> = 59,48 × 7,5 − 30,33 = 446,10 − 30,33 = <b>415,77 kcal</b><span class="why">Elijo la fila por sexo y edad. Primero multiplico, después resto.</span></div>
+<div><b>Paso 2 · × FA</b> = 415,77 × 1,2 = <b>498,92 kcal</b><span class="why">Reposo relativo = 1,2.</span></div>
+<div><b>Paso 3 · × FP</b> = 498,92 × 1,1 = <b>548,82 kcal</b><span class="why">Infección controlada = 1,1–1,2; el enunciado fijó 1,1.</span></div>
+<div><b>Paso 4 · + Crecimiento</b> (niño 6–9 m) = 11,8 g/día × 1,5 kcal/g = <b>17,7 kcal</b><span class="why">Es menor de 12 meses: se suma obligatoriamente.</span></div>
+<div><b>GET</b> = 548,82 + 17,7 = <b>566,5 kcal/día</b> (≈ 567 kcal)</div>
+<div><b>Proteínas</b> = 7,5 kg × 1,31 g/kg × 1,1 = <b>10,8 g/día</b><span class="why">8 meses está más cerca de 0,5 años (NSI 1,31) que de 1 año (1,14).</span></div>
+</div></details>
+<details class="ex"><summary>Ejemplo resuelto 2 · Gestante (del Consolidado)</summary>
+<div class="calc">
+<div>Gestante de 25 SG (2.º trimestre), 79 kg, IMC 30 (sobrepeso) → 25 kcal/kg</div>
+<div>Energía = 79 × 25 = 1975 kcal + 300 kcal (2.º trimestre) = <b>2275 kcal/día</b></div>
+<div>Proteínas = 79 × 1 g/kg = 79 g + 8 g = <b>87 g/día</b></div>
+</div></details>
+</section>
+
+<!-- ============ 6 ============ -->
+<section class="gsec" id="s6">
+<h2><span class="nn">6</span>Del requerimiento al volumen: mL/día, mL/vez y mL/h</h2>
+<p class="lead">Aquí está lo que más se confunde. Son cuatro números distintos y cada uno responde una pregunta distinta:</p>
+<div class="diff">
+<div><b>mL/día</b><span>¿Cuánto recibe en total en 24 h?</span></div>
+<div><b>mL/vez</b><span>¿Cuánto recibe en cada toma o bolo?</span></div>
+<div><b>veces/día</b><span>¿Cuántas tomas o bolos al día? (y cada cuántas horas)</span></div>
+<div><b>mL/h</b><span>¿A qué velocidad programo la bomba (BIC)?</span></div>
+</div>
+<div class="formula">Volumen total (mL/día) = Energía a aportar (kcal/día) ÷ densidad energética (kcal/mL)</div>
+<div class="formula">Volumen por vez (mL) = Volumen total ÷ N.º de tomas</div>
+<div class="formula">Intervalo (h) = 24 h ÷ N.º de tomas &nbsp;&nbsp;·&nbsp;&nbsp; N.º de tomas = 24 ÷ intervalo</div>
+<div class="formula">Velocidad (mL/h) = Volumen total ÷ horas de infusión</div>
+<ul>
+<li><b>Bolo</b> → se prescribe mL/vez, veces al día, cada cuántas horas y horario. <b>No</b> se escribe mL/h.</li>
+<li><b>BIC</b> → se prescribe mL/día, mL/h y horas de infusión. <b>No</b> se escriben tomas.</li>
+<li>Comprobación: mL/vez × veces = mL/día; mL/h × horas = mL/día. Si no cuadra, hay un error.</li>
+</ul>
+<h4>Fraccionamiento de la leche en lactantes <span class="src doc">Apuntes</span></h4>
+<div class="tbl"><table><thead><tr><th>Edad</th><th>Frecuencia</th><th>Volumen</th></tr></thead><tbody>
+<tr><td>Primeros 15–20 días</td><td>≈ 8 tomas en 24 h; no más de 3 h sin lactar</td><td>—</td></tr>
+<tr><td>Hasta 2–3 meses</td><td>Cada 3 horas, 8–7 veces</td><td>60 mL</td></tr>
+<tr><td>3–6 meses</td><td>Cada 4 horas, 6–5 veces</td><td>200 mL</td></tr>
+<tr><td>6–8 meses</td><td>4 leches + 1 SP 150 mL + 100 mL PF</td><td>200 mL</td></tr>
+<tr><td>8–12 meses</td><td>3 leches + 2 (SP 180 mL + 100 mL PF)</td><td>200 mL</td></tr>
+<tr><td>12–23 meses</td><td>2 leches + 2 comidas (+ 100 mL PF)</td><td>200–250 mL</td></tr>
+</tbody></table></div>
+<p class="muted" style="font-size:14px">SP = sopa puré; PF = puré de fruta. La leche nocturna se empieza a sacar desde el año (obesidad y caries).</p>
+
+<details class="ex" open><summary>Ejemplo resuelto 3 · La PD del PPT: NAN 1 al 13 %, 420 mL/día, 8 veces</summary>
+<div class="calc">
+<div><b>mL por vez</b> = 420 mL ÷ 8 = 52,5 mL → se redondea a <b>53 mL x vez</b></div>
+<div><b>Intervalo</b> = 24 h ÷ 8 tomas = <b>cada 3 horas</b> → 7:00 – 10:00 – 13:00 – 16:00 – 19:00 – 22:00 – (01:00) – 05:00<span class="why">El ejemplo del PPT escribe 02:00 – 05:00 en la madrugada: los horarios nocturnos se acomodan al servicio.</span></div>
+<div><b>Energía</b> = 420 mL × 0,67 kcal/mL = <b>281,4 kcal/día</b><span class="why">FI: 67 kcal/100 mL = 0,67 kcal/mL (dato de tus apuntes).</span></div>
+</div></details>
+<details class="ex"><summary>Ejemplo resuelto 4 · Aporte hídrico (del PPT)</summary>
+<div class="calc">
+<div>RN de 10 días, 3,5 kg; necesidad de agua 125–150 mL/kg/día → uso 150</div>
+<div>Agua = 3,5 kg × 150 mL/kg = <b>525 mL/día</b></div>
+<div>÷ 8 tomas = 65,6 → <b>65 mL por mamadera</b></div>
+</div></details>
+<details class="ex"><summary>Ejemplo resuelto 5 · Enteral por BIC y por bolo (del PPT y Consolidado)</summary>
+<div class="calc">
+<div><b>BIC</b>: Pediasure al 22 %, 1000 mL/día en 20 horas → 1000 ÷ 20 = <b>50 mL/hora</b></div>
+<div><b>Bolo</b>: 60 mL/vez × 8 veces = <b>480 mL/día</b>; 24 ÷ 8 = <b>cada 3 horas</b> (7:00 – 10:00 – 13:00 – 16:00 – 19:00 – 22:00 – 01:00 – 04:00)</div>
+<div><b>Parenteral</b>: SmofKabiven central, 986 mL en 22 horas → 986 ÷ 22 = 44,8 ≈ <b>45 mL/hora</b></div>
+</div></details>
+<h3>Nutrición mixta: cómo repartir</h3>
+<p>Tus apuntes muestran la mixta en lactantes (fórmula + LM a libre demanda; leche + papillas). El método para repartir los aportes entre dos vías es aritmético:</p>
+<ol class="steps">
+<li><div><p><b>Calcula el requerimiento total</b> (GET y proteínas).</p></div></li>
+<li><div><p><b>Estima lo que cubre la vía oral</b> (registro de ingesta, % de lo que come).</p><div class="formula">kcal orales = GET × % que come ÷ 100</div></div></li>
+<li><div><p><b>Calcula lo que falta</b>: kcal a aportar por la segunda vía = GET − kcal orales.</p></div></li>
+<li><div><p><b>Convierte a volumen</b>: mL = kcal que faltan ÷ kcal/mL de la fórmula.</p></div></li>
+<li><div><p><b>Elige el método</b> y calcula mL/h (BIC) o mL/vez (bolo). Una BIC nocturna deja libres las comidas del día. <span class="src gen">Complemento</span></p></div></li>
+</ol>
+<details class="ex"><summary>Ejemplo resuelto 6 · Mixta oral + enteral nocturna</summary>
+<p><b>Datos:</b> escolar con GET de 1600 kcal; come el 70 % por boca. Fórmula de 1 kcal/mL <span class="src hyp">Dato hipotético</span> en BIC nocturna de 10 h.</p>
+<div class="calc">
+<div>kcal orales = 1600 × 70 ÷ 100 = <b>1120 kcal</b></div>
+<div>kcal por enteral = 1600 − 1120 = <b>480 kcal</b> (el 30 %)</div>
+<div>Volumen = 480 kcal ÷ 1 kcal/mL = <b>480 mL/día</b></div>
+<div>Velocidad = 480 mL ÷ 10 h = <b>48 mL/h</b> (p. ej., de 22:00 a 08:00)</div>
+</div></details>
+</section>
+
+<!-- ============ 7 ============ -->
+<section class="gsec" id="s7">
+<h2><span class="nn">7</span>Porcentaje de dilución y gramaje</h2>
+<div class="box key"><span class="bt">Qué significa</span>
+<p>Una fórmula <b>al 13 %</b> tiene <b>13 g de polvo por cada 100 mL de preparación final</b>. «Pediasure al 22 %» = 22 g de polvo en 100 mL de preparación. Es un porcentaje peso/volumen: gramos de producto por 100 mL del volumen <b>final</b> (no del agua).</p></div>
+<h3>Las tres fórmulas de la dilución</h3>
+<div class="formula">Gramos de polvo = Volumen final (mL) × % dilución ÷ 100</div>
+<div class="formula">Volumen final (mL) = Gramos de polvo × 100 ÷ % dilución</div>
+<div class="formula">% dilución = Gramos de polvo ÷ Volumen final (mL) × 100</div>
+<p>Las tres son la misma regla de tres: <b>% g → 100 mL</b>. Si te dan el volumen, buscas gramos; si te dan los gramos, buscas el volumen.</p>
+<details class="ex" open><summary>Ejemplo resuelto 7 · Me dan el volumen final</summary>
+<div class="tbl"><table><thead><tr><th>Preparación</th><th>Operación</th><th>Gramos de polvo</th></tr></thead><tbody>
+<tr><td>420 mL al 13 % (FI)</td><td>420 × 13 ÷ 100</td><td><b>54,6 g</b></td></tr>
+<tr><td>800 mL al 13 % (NAN 1, PD de papillas)</td><td>800 × 13 ÷ 100</td><td><b>104 g</b></td></tr>
+<tr><td>200 mL al 15 % (continuación)</td><td>200 × 15 ÷ 100</td><td><b>30 g</b></td></tr>
+<tr><td>1000 mL al 22 % (Pediasure)</td><td>1000 × 22 ÷ 100</td><td><b>220 g</b></td></tr>
+<tr><td>500 mL al 10 % (LPC 10 %)</td><td>500 × 10 ÷ 100</td><td><b>50 g</b></td></tr>
+<tr><td>250 mL al 20 %</td><td>250 × 20 ÷ 100</td><td><b>50 g</b></td></tr>
+<tr><td>100 mL al 12 %</td><td>100 × 12 ÷ 100</td><td><b>12 g</b></td></tr>
+</tbody></table></div></details>
+<details class="ex"><summary>Ejemplo resuelto 8 · Me dan los gramos de producto</summary>
+<div class="calc">
+<div>Tengo 39 g de FI y quiero prepararla al 13 %: volumen final = 39 × 100 ÷ 13 = <b>300 mL</b></div>
+<div>Tengo 66 g de polvo y preparo 300 mL: % = 66 ÷ 300 × 100 = <b>22 %</b></div>
+</div></details>
+<h3>¿Cuánta agua agrego?</h3>
+<div class="box gen"><span class="bt">Tus apuntes no lo especifican</span>
+<p>El polvo ocupa volumen al disolverse, así que <b>el agua es menor que el volumen final</b>. La forma práctica es <b>aforar</b>: disolver el polvo en parte del agua y completar hasta el volumen final (por ejemplo, en una probeta o mamadera graduada). Si necesitas el agua exacta, la da la <b>ficha técnica</b> (p. ej., «X g de polvo + Y mL de agua = Z mL»).</p></div>
+<div class="formula">Agua (mL) = Volumen final × (mL de agua de la ficha ÷ mL finales de la ficha)</div>
+<details class="ex"><summary>Ejemplo resuelto 9 · Agua con una ficha</summary>
+<p>Ficha <span class="src hyp">Dato hipotético</span>: «22 g de polvo + 85 mL de agua = 100 mL de preparación». Quiero 1000 mL.</p>
+<div class="calc">
+<div>Polvo = 1000 × 22 ÷ 100 = <b>220 g</b></div>
+<div>Agua = 1000 × 85 ÷ 100 = <b>850 mL</b> (y se comprueba que el volumen final llegue a 1000 mL)</div>
+</div></details>
+<h3>El gramaje según los requerimientos</h3>
+<ol class="steps">
+<li><div><p><b>Energía por gramo de polvo</b> (de la ficha): kcal/g = kcal por 100 g ÷ 100. O, si conoces la densidad a una dilución: kcal/g = (kcal/100 mL) ÷ (g/100 mL).</p></div></li>
+<li><div><p><b>Gramos para cubrir la energía</b> = kcal requeridas ÷ kcal/g.</p></div></li>
+<li><div><p><b>Volumen final</b> = gramos × 100 ÷ % dilución.</p></div></li>
+</ol>
+<details class="ex"><summary>Ejemplo resuelto 10 · FI para cubrir 470 kcal</summary>
+<div class="calc">
+<div>kcal por g de FI = 67 kcal ÷ 13 g = <b>5,15 kcal/g</b><span class="why">67 kcal/100 mL al 13 % (apuntes) → 13 g de polvo aportan 67 kcal.</span></div>
+<div>Gramos = 470 ÷ 5,15 = <b>91,2 g</b></div>
+<div>Volumen al 13 % = 91,2 × 100 ÷ 13 = <b>701,8 mL</b></div>
+<div>Comprobación directa: 470 kcal ÷ 0,67 kcal/mL = <b>701,5 mL</b> (la diferencia es solo por redondeo)</div>
+</div></details>
+</section>
+
+<!-- ============ 8 ============ -->
+<section class="gsec" id="s8">
+<h2><span class="nn">8</span>Fórmulas comerciales: cómo leer la ficha técnica</h2>
+<div class="box gen"><span class="bt">Ojo</span><p>Tus documentos solo traen la dilución (13 %, 13–15 %, 22 %) y la densidad promedio de la FI (67 kcal/100 mL). La composición real de NAN, Pediasure, Ensure o una fórmula RTH debes leerla en la ficha que te entreguen.</p></div>
+<div class="tbl"><table><thead><tr><th>Dato de la ficha</th><th>Qué significa</th><th>Cómo lo uso</th></tr></thead><tbody>
+<tr><td><b>Energía por 100 g</b> (polvo)</td><td>kcal que aportan 100 g de polvo</td><td>kcal/g = valor ÷ 100 → kcal de la preparación = g × kcal/g</td></tr>
+<tr><td><b>Proteínas por 100 g</b></td><td>g de proteína en 100 g de polvo</td><td>g prot = g de polvo × (prot/100 g) ÷ 100</td></tr>
+<tr><td><b>CHO y lípidos por 100 g</b></td><td>Igual que la proteína</td><td>Para calcular % VCT y clasificar normo/hiper</td></tr>
+<tr><td><b>Energía por mL</b> (densidad)</td><td>kcal en 1 mL ya preparado (líquidas o a la dilución estándar)</td><td>Volumen = kcal ÷ kcal/mL; kcal = mL × kcal/mL</td></tr>
+<tr><td><b>Dilución recomendada</b></td><td>g de polvo por 100 mL</td><td>Gramos = volumen × % ÷ 100</td></tr>
+<tr><td><b>Volumen final preparado</b></td><td>Cuánto rinde una medida o un envase</td><td>Agua y número de medidas</td></tr>
+<tr><td><b>Osmolaridad</b></td><td>Concentración de partículas</td><td>Si se concentra la fórmula o se agregan módulos, sube. Tus apuntes no dan valores ni límites: consulta la ficha y a tu docente</td></tr>
+</tbody></table></div>
+<h3>Polvo y líquida (RTH)</h3>
+<ul>
+<li><b>En polvo</b>: se reconstituye a una dilución (%). Cambia la dilución y cambian las kcal/mL.</li>
+<li><b>Líquida lista para usar (RTH, <i>ready to hang</i>)</b>: viene preparada, con densidad fija (kcal/mL) y en envases de volumen fijo. No se diluye; se calcula solo con mL × kcal/mL. <span class="src gen">Complemento</span></li>
+</ul>
+<details class="ex" open><summary>Ejemplo resuelto 11 · Ficha de una fórmula polimérica pediátrica en polvo</summary>
+<p>Ficha <span class="src hyp">Dato hipotético</span>: por 100 g de polvo → 455 kcal; 13,6 g de proteínas. Dilución estándar 22 %. Preparo 1250 mL.</p>
+<div class="calc">
+<div>Polvo = 1250 × 22 ÷ 100 = <b>275 g</b></div>
+<div>Energía = 275 g × 4,55 kcal/g = <b>1251 kcal</b> → densidad ≈ 1,0 kcal/mL</div>
+<div>Proteínas = 275 × 13,6 ÷ 100 = <b>37,4 g</b></div>
+</div></details>
+</section>
+
+<!-- ============ 9 ============ -->
+<section class="gsec" id="s9">
+<h2><span class="nn">9</span>Adecuación nutricional</h2>
+<p>La adecuación compara lo que <b>aporta</b> la prescripción con lo que el paciente <b>requiere</b>.</p>
+<div class="formula">% adecuación energética = kcal aportadas ÷ kcal requeridas × 100</div>
+<div class="formula">% adecuación proteica = g de proteína aportados ÷ g requeridos × 100</div>
+<div class="formula">Déficit (o exceso) = requerimiento − aporte</div>
+<div class="box gen"><span class="bt">Cómo interpretarla</span><p>Tus documentos no traen puntos de corte. En los cursos de dietética se usa habitualmente <b>90–110 % = adecuado</b>; bajo 90 % déficit; sobre 110 % exceso. Confirma el rango con tu docente. Recuerda una excepción que sí está en tus apuntes: en desnutrición moderada–severa se <b>parte</b> con 1/3 del GET, así que una adecuación baja al inicio es intencional.</p></div>
+<details class="ex" open><summary>Ejemplo resuelto 12 · Adecuación de la PD de NAN 1</summary>
+<p>Lactante con GET de 470 kcal que recibe 420 mL de FI al 13 %.</p>
+<div class="calc">
+<div>Aporte = 420 × 0,67 = <b>281,4 kcal</b></div>
+<div>Adecuación = 281,4 ÷ 470 × 100 = <b>59,9 %</b> → déficit de 470 − 281,4 = <b>188,6 kcal</b></div>
+<div>Interpretación: no cubre; se aumenta el volumen o se modula. Si fuera un desnutrido moderado en inicio (1/3 GET = 156,7 kcal), 281,4 kcal <b>sobrepasa</b> el inicio indicado.</div>
+</div></details>
+</section>
+
+<!-- ============ 10 ============ -->
+<section class="gsec" id="s10">
+<h2><span class="nn">10</span>Módulos nutricionales</h2>
+<div class="box doc"><span class="bt">En tus apuntes</span><p>Se prescriben «módulos con dilución» y «modulado (%)»: «modulado con FPP al 5 %». El porcentaje del módulo se lee igual que la dilución: <b>5 % = 5 g de módulo por cada 100 mL de preparación</b>.</p></div>
+<div class="formula">Gramos de módulo (por %) = Volumen de la preparación × % del módulo ÷ 100</div>
+<div class="formula">Gramos de módulo (por déficit) = Déficit del nutriente ÷ aporte del módulo por gramo</div>
+<div class="formula">Aporte del módulo = gramos de módulo × kcal/g (y × g prot/g)</div>
+<div class="tbl"><table><thead><tr><th>Módulo</th><th>Para qué sirve</th><th>Qué déficit corrige</th><th>Ojo con</th></tr></thead><tbody>
+<tr><td><b>Calórico</b> (mixto)</td><td>Subir kcal sin subir volumen</td><td>Déficit energético con volumen limitado</td><td>Cambia la distribución de macronutrientes</td></tr>
+<tr><td><b>De carbohidratos</b> (p. ej., maltodextrina)</td><td>Subir kcal con CHO (≈ 4 kcal/g)</td><td>Déficit energético</td><td>Sube la osmolaridad; vigilar glicemia</td></tr>
+<tr><td><b>De lípidos</b> (aceite, TCM)</td><td>Subir kcal con poco volumen (≈ 9 kcal/g)</td><td>Déficit energético; TCM en mala absorción de grasas</td><td>Que los lípidos no superen el % VCT recomendado para la edad</td></tr>
+<tr><td><b>Proteico</b></td><td>Subir proteínas</td><td>Déficit proteico (catabolismo, DNT, heridas)</td><td>También aporta kcal (≈ 4 kcal/g de proteína); no superar 4 g/kg</td></tr>
+</tbody></table></div>
+<p class="muted" style="font-size:14px">Tabla de módulos: <span class="src gen">Complemento general</span>. Las kcal por gramo (4 / 4 / 9) son los factores de Atwater; la composición real de cada módulo está en su ficha.</p>
+<h3>Regla de orden</h3>
+<p>Cuando faltan <b>kcal y proteínas</b>, calcula <b>primero el módulo proteico</b>, suma las kcal que ese módulo aporta y solo después calcula el módulo calórico con las kcal que siguen faltando. Si lo haces al revés, te pasas de calorías.</p>
+<details class="ex" open><summary>Ejemplo resuelto 13 · Tu caso: 1800 kcal y 75 g de proteínas con una fórmula RTH</summary>
+<p><b>Fichas</b> <span class="src hyp">Datos hipotéticos</span>: RTH polimérica 1,0 kcal/mL y 4,0 g de proteínas/100 mL. El volumen tolerado es <b>1500 mL/día</b>. Módulo proteico: por 100 g → 90 g de proteínas y 360 kcal (0,9 g prot/g; 3,6 kcal/g). Módulo calórico de maltodextrina: por 100 g → 380 kcal (3,8 kcal/g).</p>
+<div class="calc">
+<div><b>1 · Aporte de la RTH</b>: energía = 1500 mL × 1,0 = <b>1500 kcal</b>; proteínas = 1500 × 4,0 ÷ 100 = <b>60 g</b></div>
+<div><b>2 · Déficit</b>: 1800 − 1500 = <b>300 kcal</b>; 75 − 60 = <b>15 g de proteínas</b></div>
+<div><b>3 · Adecuación inicial</b>: 1500 ÷ 1800 × 100 = <b>83,3 %</b>; 60 ÷ 75 × 100 = <b>80 %</b> → déficit en ambos<span class="why">No se puede subir el volumen (tolerancia), así que corresponde modular.</span></div>
+<div><b>4 · Módulo proteico primero</b>: 15 g ÷ 0,9 g/g = <b>16,7 g</b> de módulo → aporta 16,7 × 3,6 = <b>60 kcal</b></div>
+<div><b>5 · kcal que aún faltan</b>: 300 − 60 = <b>240 kcal</b></div>
+<div><b>6 · Módulo calórico</b>: 240 ÷ 3,8 kcal/g = <b>63,2 g</b> de maltodextrina</div>
+<div><b>7 · Aporte final</b>: 1500 + 60 + 240 = <b>1800 kcal</b>; 60 + 15 = <b>75 g de proteínas</b></div>
+<div><b>8 · Adecuación final</b>: 1800 ÷ 1800 = <b>100 %</b>; 75 ÷ 75 = <b>100 %</b></div>
+<div><b>9 · Expresado como modulación (%)</b>: módulo proteico 16,7 g ÷ 1500 mL × 100 = <b>1,1 %</b>; maltodextrina 63,2 ÷ 1500 × 100 = <b>4,2 %</b></div>
+</div>
+<p><b>Si tu medida (cucharada) pesa, por ejemplo, 5 g</b> <span class="src hyp">Dato hipotético</span>: 63,2 g ÷ 5 g = 12,6 ≈ 12,5 medidas al día. La cantidad de medidas solo se puede calcular con el peso de la medida de la ficha.</p>
+</details>
+<details class="ex"><summary>Ejemplo resuelto 14 · La modulación del PPT: NAN 1 al 13 % modulado al 5 %</summary>
+<div class="calc">
+<div>Volumen = 420 mL → módulo = 420 × 5 ÷ 100 = <b>21 g de módulo al día</b> (2,6 g en cada toma de 53 mL)</div>
+<div>Si el módulo aportara 3,8 kcal/g <span class="src hyp">Dato hipotético</span>: 21 × 3,8 = 79,8 kcal → total 281,4 + 79,8 = <b>361,2 kcal</b>. Por eso esa PD se califica como hipercalórica.</div>
+</div></details>
+</section>
+
+<!-- ============ 11 ============ -->
+<section class="gsec" id="s11">
+<h2><span class="nn">11</span>Modificar y enriquecer una fórmula</h2>
+<div class="tbl"><table><thead><tr><th>Situación</th><th>Qué hago</th><th>Cálculo</th></tr></thead><tbody>
+<tr><td><b>No cubre las kcal</b> y el volumen puede subir</td><td>Aumento el volumen</td><td>mL = kcal requeridas ÷ kcal/mL</td></tr>
+<tr><td><b>No cubre las kcal</b> y el volumen <b>no</b> puede subir</td><td>Agrego módulo calórico (o concentro la fórmula)</td><td>g módulo = kcal faltantes ÷ kcal/g</td></tr>
+<tr><td><b>No cubre las proteínas</b></td><td>Agrego módulo proteico</td><td>g módulo = g prot faltantes ÷ g prot/g del módulo</td></tr>
+<tr><td><b>Aporta demasiada energía para el volumen</b> (o al revés: el volumen necesario excede lo tolerado)</td><td>Ajusto la concentración: necesito más kcal por mL</td><td>kcal/mL necesaria = kcal ÷ mL tolerados → % nuevo = kcal/mL necesaria ÷ kcal/g × 100</td></tr>
+<tr><td><b>Ajustar a una concentración dada</b></td><td>Recalculo los gramos</td><td>g = mL × % ÷ 100</td></tr>
+</tbody></table></div>
+<details class="ex" open><summary>Ejemplo resuelto 15 · Concentrar por restricción de volumen</summary>
+<p>Preescolar que requiere 1250 kcal, pero solo tolera 1000 mL/día. Fórmula de la ficha del ejemplo 11: 4,55 kcal/g <span class="src hyp">Dato hipotético</span>.</p>
+<div class="calc">
+<div>Densidad necesaria = 1250 kcal ÷ 1000 mL = <b>1,25 kcal/mL</b></div>
+<div>Gramos de polvo = 1250 kcal ÷ 4,55 kcal/g = <b>274,7 g</b></div>
+<div>Nueva dilución = 274,7 g ÷ 1000 mL × 100 = <b>27,5 %</b> (en vez de 22 %)</div>
+<div>Comprobación: 274,7 g × 4,55 = 1250 kcal en 1000 mL ✔</div>
+</div>
+<div class="box gen"><span class="bt">Antes de concentrar</span><p>Concentrar sube la osmolaridad y baja el agua libre. Tus apuntes no dan límites: verifica la ficha y pregunta a tu docente si se acepta o si debes preferir un módulo.</p></div>
+</details>
+<h3>Cómo comprobar que la preparación cumple</h3>
+<ol>
+<li>Suma los aportes: fórmula + cada módulo (kcal y proteínas).</li>
+<li>Calcula la adecuación final (meta 90–110 % salvo inicio en DNT).</li>
+<li>Revisa proteínas en g/kg (no sobrepasar 4 g/kg) y su % del VCT.</li>
+<li>Comprueba los volúmenes: mL/vez × veces o mL/h × horas = mL/día.</li>
+<li>Clasifica los aspectos cuantitativos (hipo/normo/hiper) para escribirlos en la PD.</li>
+</ol>
+</section>
+
+<!-- ============ 12 ============ -->
+<section class="gsec" id="s12">
+<h2><span class="nn">12</span>Redacción de la prescripción dietoterapéutica</h2>
+<h3>Componentes y orden <span class="src doc">Apuntes</span></h3>
+<div class="tbl"><table><thead><tr><th>PD de fórmulas (lactantes)</th><th>PD de papillas</th><th>PD preescolar / gestante</th></tr></thead><tbody><tr>
+<td><ol><li>Régimen (categoría según edad)</li><li>Vía oral → por chupete</li><li>Tipo de leche/fórmula (nombre)</li><li>Dilución (%)</li><li>Volumen día</li><li>Volumen x vez</li><li>Veces al día</li><li>Cada cuántas horas</li><li>Horario</li><li>Módulos con dilución</li><li>Aspectos cuantitativos (hipo/normo/hiper)</li></ol></td>
+<td><ol><li>Régimen + digestibilidad + aspectos cuantitativos + horario + temperatura</li><li>Tipo de leche/fórmula</li><li>Dilución (%)</li><li>Vía oral → por chupete</li><li>Volumen día</li><li>Volumen x vez</li><li>Veces al día</li><li>+ n.º de papillas, cc x vez, consistencia y digestibilidad</li><li>Cada cuántas horas</li><li>Horario</li></ol></td>
+<td><ol><li>Régimen (categoría según edad) o tipo de nutrición (gestante)</li><li>Vía (oral, enteral: SNG/SNY/GTT/YTT, BIC o bolo; parenteral: central o periférica, continua o cíclica)</li><li>Consistencia (normal, líquido, papilla, blando)</li><li>Digestibilidad (común, liviano, sin residuos)</li><li>Aspectos cuantitativos</li><li>Volúmenes</li><li>Temperatura</li><li>Tiempos de comida / horario (4C + 2C: D-C-A-O-C-C)</li><li>Suplementado – modulado (%)</li></ol></td>
+</tr></tbody></table></div>
+<p>La PD <b>detallada</b> (régimen – fórmula – horarios, con el desglose de cada horario) se escribe <b>solo si la solicitan los docentes</b>.</p>
+
+<h3>Modelos textuales de tus apuntes <span class="src doc">Apuntes</span></h3>
+<p><b>Lactancia materna</b></p>
+<div class="rx">Régimen lactante menor LM a libre demanda.</div>
+<p><b>Fórmula láctea (oral, por chupete)</b></p>
+<div class="rx">Régimen lactante menor por chupete, NAN 1 al 13 %, 420 ml/día, 53 ml x vez, 8 veces al día, cada 3 horas (7:00 – 10:00 – 13:00 – 16:00 – 19:00 – 22:00 – 02:00 – 05:00), modulado con FPP al 5 %, hipercalórico, hiperproteico, normoglucídico, normograso.</div>
+<p><b>Fórmula + LM (mixta en lactante)</b></p>
+<div class="rx">Régimen lactante menor por chupete, NAN 1 al 13 %, 420 ml/día, 53 ml x vez, 8 veces al día, cada 3 horas. 7:00 – 10:00 – 13:00 – 16:00 – 19:00 – 22:00 – 02:00 – 05:00. Normocalórico, normoproteico, normoglucídico, normograso más LM a libre demanda.</div>
+<p><b>Papillas</b></p>
+<div class="rx">Régimen lactante menor liviano, normocalórico, normoproteico, normoglucídico sin sacarosa, normograso, horario normal, temperatura templada. NAN 1 al 13 %, por chupete, 800 ml/día, 200 ml x vez, 4 veces al día más 1 papilla puré con puré de fruta liviano, cada 4 horas (7:00 – 11:00 – 15:00 – 19:00 – 23:00).</div>
+<p><b>Preescolar vía oral</b></p>
+<div class="rx">Régimen preescolar blando liviano, hipercalórico, hiperproteico, normoglucídico, normograso, volúmenes parciales y totales normales, temperatura templada, 4 C + 2 C (D-C-A-O-C-C), suplementado en Fe.</div>
+<p><b>Gestante vía oral</b></p>
+<div class="rx">Nutrición oral blando liviano, normocalórico, normoproteico, normoglucídico, normograso, volúmenes parciales y totales normales, temperatura templada, horario normal 4 C + 2 C (D-C-A-O-C-C), suplementado en Fe, Ca, AF.</div>
+<p><b>Enteral por BIC</b></p>
+<div class="rx">Nutrición enteral exclusiva Pediasure al 22 %, vía SNG, por BIC, 1000 ml/día, 50 ml/hora en 20 horas, normocalórico, normoproteico, normoglucídico, normograso.</div>
+<p><b>Enteral por bolo</b></p>
+<div class="rx">Nutrición enteral exclusiva Pediasure al 22 %, vía GTT, por BOLO, 60 ml/vez, 8 veces al día (7:00 – 10:00 – 13:00 – 16:00 – 19:00 – 22:00 – 01:00 – 04:00), normocalórico, normoproteico, normoglucídico, normograso.</div>
+<p><b>Parenteral</b></p>
+<div class="rx">Nutrición parenteral SmofKabiven central, vía catéter venoso central por BIC, 986 ml, 45 ml hora en 22 horas, normocalórico, normoproteico, normoglucídico, normograso.</div>
+<p class="muted" style="font-size:14px">Tus apuntes no traen el cálculo de una NP (glucosa, aminoácidos, lípidos, osmolaridad); solo este modelo de redacción y las calorías de inicio (40 % del GET en DNT moderada–severa).</p>
+
+<h3>Ejemplos integrados (con todos los cálculos)</h3>
+<details class="ex" open><summary>Ejemplo integrado A · Enteral por BIC con gramaje y agua</summary>
+<p><b>Caso:</b> niño de 4 años, 16 kg, eutrófico, con infección controlada (FP 1,2), reposo relativo (FA 1,2), con disfagia y SNG. Ficha hipotética del ejemplo 11 (22 %; 1 kcal/mL; 22 g + 85 mL de agua = 100 mL).</p>
+<div class="calc">
+<div>TMB = 22,7 × 16 + 505 = <b>868,2 kcal</b> → GET = 868,2 × 1,2 × 1,2 = <b>1250,2 kcal</b> (sin crecimiento: es mayor de 1 año)</div>
+<div>Proteínas = 16 × 0,86 × 1,2 = <b>16,5 g</b></div>
+<div>Vía: intestino funcionante + no traga con seguridad → <b>enteral exclusiva por SNG</b>; método <b>BIC</b> (mejor tolerancia; razonamiento general)</div>
+<div>Volumen = 1250 kcal ÷ 1 kcal/mL = <b>1250 mL/día</b>; en 20 h → 1250 ÷ 20 = <b>62,5 mL/h</b></div>
+<div>Polvo = 1250 × 22 ÷ 100 = <b>275 g</b>; agua = 1250 × 0,85 = <b>1062,5 mL</b>, aforando a 1250 mL</div>
+<div>Proteínas aportadas = 275 × 13,6 ÷ 100 = <b>37,4 g</b> = 2,3 g/kg → adecuación 227 %: sobre el NSI × FP, bajo el máximo de 4 g/kg → <b>hiperproteico</b></div>
+<div>Adecuación energética = 1250 ÷ 1250,2 × 100 = <b>100 %</b> → normocalórico</div>
+</div>
+<div class="rx">Nutrición enteral exclusiva, fórmula polimérica pediátrica al 22 % (275 g de polvo aforados a 1250 ml), vía SNG, por BIC, 1250 ml/día, 62,5 ml/hora en 20 horas, normocalórico, hiperproteico, normoglucídico, normograso.</div>
+</details>
+<details class="ex"><summary>Ejemplo integrado B · Enteral por bolo</summary>
+<p><b>Caso:</b> el mismo niño, ya estable, con GTT. Se pasa a bolos cada 3 horas.</p>
+<div class="calc">
+<div>Tomas = 24 ÷ 3 = <b>8 veces</b>; volumen por bolo = 1250 ÷ 8 = 156,25 ≈ <b>156 mL/vez</b></div>
+</div>
+<div class="rx">Nutrición enteral exclusiva, fórmula polimérica pediátrica al 22 %, vía GTT, por BOLO, 156 ml/vez, 8 veces al día (7:00 – 10:00 – 13:00 – 16:00 – 19:00 – 22:00 – 01:00 – 04:00), normocalórico, hiperproteico, normoglucídico, normograso.</div>
+</details>
+<details class="ex"><summary>Ejemplo integrado C · Nutrición mixta</summary>
+<p><b>Caso:</b> escolar con GET 1600 kcal que come el 70 % (ejemplo 6).</p>
+<div class="rx">Nutrición mixta: régimen escolar común, normocalórico, normoproteico, normoglucídico, normograso, volúmenes parciales y totales normales, temperatura templada, 4 C + 2 C (D-C-A-O-C-C), más nutrición enteral nocturna fórmula polimérica al 22 %, vía SNG, por BIC, 480 ml/día, 48 ml/hora en 10 horas (22:00 a 08:00).</div>
+<p class="muted" style="font-size:14px">Tus apuntes no traen un modelo de PD mixta oral + enteral; esta redacción une los dos modelos que sí traen (oral y enteral por BIC).</p>
+</details>
+</section>
+
+<!-- ============ 13 ============ -->
+<section class="gsec" id="s13">
+<h2><span class="nn">13</span>Checklist final</h2>
+<p class="lead">Úsala en orden cada vez. Las casillas son solo para ir marcando en pantalla.</p>
+<div class="phase">A · Evaluar</div>
+<ul class="check">
+<li><input type="checkbox" id="c1"><label for="c1">Edad cronológica y categoría (nombre del régimen).</label></li>
+<li><input type="checkbox" id="c2"><label for="c2">Sexo, peso, talla y diagnóstico nutricional integrado.</label></li>
+<li><input type="checkbox" id="c3"><label for="c3">Contexto (hospitalizado o ambulatorio), diagnóstico médico (FP) y postración (FA).</label></li>
+<li><input type="checkbox" id="c4"><label for="c4">Conciencia, deglución, función digestiva y cuánto come.</label></li>
+</ul>
+<div class="phase">B · Decidir</div>
+<ul class="check">
+<li><input type="checkbox" id="c5"><label for="c5">Vía: oral, enteral (SNG/SNY/GTT/YTT), parenteral (central/periférica) o mixta. Justificada.</label></li>
+<li><input type="checkbox" id="c6"><label for="c6">Fórmula según edad (LM, FI, continuación, leche de vaca, Pediasure/Ensure) y situación.</label></li>
+<li><input type="checkbox" id="c7"><label for="c7">Método: BIC (mL/h en X horas) o bolo (mL/vez, veces, horario).</label></li>
+</ul>
+<div class="phase">C · Calcular</div>
+<ul class="check">
+<li><input type="checkbox" id="c8"><label for="c8">Peso a utilizar (real, ideal, DE anterior, ajustado).</label></li>
+<li><input type="checkbox" id="c9"><label for="c9">TMB (Schofield u OMS) × FA × FP + crecimiento si es menor de 12 meses.</label></li>
+<li><input type="checkbox" id="c10"><label for="c10">Calorías de inicio si hay DNT moderada–severa (1/3 GET oral/enteral; 40 % GET parenteral).</label></li>
+<li><input type="checkbox" id="c11"><label for="c11">Proteínas = peso × NSI × FP (≤ 4 g/kg).</label></li>
+<li><input type="checkbox" id="c12"><label for="c12">Volumen total (kcal ÷ kcal/mL); mL/vez y veces, o mL/h y horas. Comprobar que cuadren.</label></li>
+<li><input type="checkbox" id="c13"><label for="c13">Gramos de polvo (mL × % ÷ 100) y agua (aforar o ficha).</label></li>
+<li><input type="checkbox" id="c14"><label for="c14">Aporte de kcal y proteínas de la preparación.</label></li>
+<li><input type="checkbox" id="c15"><label for="c15">Adecuación energética y proteica; déficit o exceso.</label></li>
+<li><input type="checkbox" id="c16"><label for="c16">Módulos: proteico primero, luego calórico; % de modulación.</label></li>
+<li><input type="checkbox" id="c17"><label for="c17">Agua: mL/kg/día según edad (si se pide el aporte hídrico).</label></li>
+</ul>
+<div class="phase">D · Redactar</div>
+<ul class="check">
+<li><input type="checkbox" id="c18"><label for="c18">Componentes en el orden de los apuntes, según el tipo de PD.</label></li>
+<li><input type="checkbox" id="c19"><label for="c19">Aspectos cuantitativos (hipo/normo/hiper calórico, proteico, glucídico, graso) coherentes con los cálculos.</label></li>
+<li><input type="checkbox" id="c20"><label for="c20">Unidades correctas (ml/día, ml x vez, ml/hora, %) y horario si corresponde.</label></li>
+</ul>
+</section>
+
+<!-- ============ 14 ============ -->
+<section class="gsec" id="s14">
+<h2><span class="nn">14</span>Pauta de evaluación para tus prescripciones</h2>
+<p class="lead">Con esta pauta corrijo los casos del Nivel 5 cuando me envías tu prescripción por escrito en el chat.</p>
+<div class="tbl"><table><thead><tr><th>Criterio</th><th>Puntos</th><th>Qué se exige para el puntaje completo</th></tr></thead><tbody>
+<tr><td>1. Análisis del paciente</td><td>8</td><td>Categoría de edad, diagnóstico nutricional, contexto, peso a utilizar justificado</td></tr>
+<tr><td>2. Vía de alimentación</td><td>8</td><td>Vía y acceso correctos, con justificación clínica</td></tr>
+<tr><td>3. Fórmula</td><td>8</td><td>Adecuada a la edad y la situación, con su dilución</td></tr>
+<tr><td>4. Método de administración</td><td>6</td><td>BIC o bolo justificado, horas o frecuencia</td></tr>
+<tr><td>5. Requerimientos</td><td>16</td><td>Ecuación, FA, FP, crecimiento, inicio en DNT, NSI × FP; operaciones y unidades</td></tr>
+<tr><td>6. Volúmenes y velocidad</td><td>14</td><td>mL/día, mL/vez y veces, o mL/h y horas; que cuadren</td></tr>
+<tr><td>7. Gramaje, agua y módulos</td><td>14</td><td>g de polvo, agua o aforo, módulos con g y %</td></tr>
+<tr><td>8. Adecuación</td><td>10</td><td>% energético y proteico bien calculados e interpretados</td></tr>
+<tr><td>9. Redacción de la PD</td><td>16</td><td>Todos los componentes en orden, aspectos cuantitativos y unidades correctas</td></tr>
+<tr><td><b>Total</b></td><td><b>100</b></td><td></td></tr>
+</tbody></table></div>
+<div class="formula">Nota (exigencia 60 %): si % &lt; 60 → 1 + 3 × % ÷ 60 &nbsp;·&nbsp; si % ≥ 60 → 4 + 3 × (% − 60) ÷ 40</div>
+<p>Ejemplos: 60 puntos = 4,0 · 80 puntos = 5,5 · 100 puntos = 7,0. Un error de cálculo arrastrado se descuenta una sola vez si el procedimiento siguiente es correcto.</p>
+<div class="box key"><span class="bt">Cómo practicar el Nivel 5</span><p>Resuelve los casos 17 a 20 del test escribiendo todo en el «espacio de desarrollo», o pídeme en el chat un caso nuevo y envíame tu prescripción completa. Te devuelvo la corrección criterio por criterio, los cálculos corregidos, la redacción correcta y la nota.</p></div>
+</section>
+
+</div>
+<div class="wrap"><footer>Elaborado a partir del PPT «Requerimientos nutricionales y alimentación en el paciente pediátrico hospitalizado» (NUT 421, UCM 2026) y del Consolidado Pediatría 2025 (Área Clínica Pediátrica UCM). Los contenidos marcados como complemento general o dato hipotético no provienen de esos documentos.</footer></div>
+</body>
+</html>
